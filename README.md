@@ -4,6 +4,9 @@ Windows x64 tools for using and inspecting Apple MFi Bluetooth controllers, with
 
 This project modernizes the approach of [Axadiw/MFIGamepadFeeder](https://github.com/Axadiw/MFIGamepadFeeder).
 
+The update is proposed upstream in [draft PR #82](https://github.com/Axadiw/MFIGamepadFeeder/pull/82).
+This standalone repository preserves the current build while that contribution is reviewed.
+
 ## Choose an app
 
 | App | Purpose | Virtual controller driver required? |
